@@ -84,7 +84,7 @@ The project includes two dashboard pages:
 - Monthly collection trends
 - Weekly new rental trends
 
-https://github.com/KumarAsishSahoo/cityfurnish_rental-business-analytics-ai-insights-/blob/main/Screenshots/Screenshot%202026-12-11%20155240.png?raw=true
+![Business Performance Overview](Screenshots/Screenshot%202026-12-11%20155240.png)
 
 **Page 2 – Business Drivers & Customer Insights**
 - Collections by product category and city
@@ -92,7 +92,7 @@ https://github.com/KumarAsishSahoo/cityfurnish_rental-business-analytics-ai-insi
 - Payment exceptions
 - Customer and payment behaviour
 
-https://github.com/KumarAsishSahoo/cityfurnish_rental-business-analytics-ai-insights-/blob/main/Screenshots/Screenshot%202026-12-11%20155311.png?raw=true
+![Business Drivers and Customer Insights](Screenshots/Screenshot%202026-12-11%20155311.png)
 
 
 ## Proposed AI-Assisted Automation Workflow
