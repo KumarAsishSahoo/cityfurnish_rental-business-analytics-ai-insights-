@@ -77,8 +77,6 @@ The forecast provides an initial demand-planning estimate. Its accuracy limitati
 
 ## Power BI Dashboards
 The project includes two dashboard pages:
-![alt text](<Screenshot 2026-12-11 155311.png>)
-![alt text](<Screenshot 2026-12-11 155240.png>)
 
 **Page 1 – Business Performance Overview**
 - Successful collections
@@ -92,7 +90,8 @@ The project includes two dashboard pages:
 - Payment exceptions
 - Customer and payment behaviour
 
-*Dashboard screenshots can be added to the repository and embedded here.*
+![alt text](<Screenshot 2026-12-11 155311.png>)
+![alt text](<Screenshot 2026-12-11 155240.png>)
 
 ## Proposed AI-Assisted Automation Workflow
 
